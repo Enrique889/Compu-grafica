@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Main_Dibujo2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|solutionrelative:configinicial\\Main_Dibujo2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.vs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|solutionrelative:configinicial\\Shader\\core.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6D0680B5-CF56-4A6D-BFB5-2C1FF7C4FB1F}|configinicial\\configinicial.vcxproj|solutionrelative:configinicial\\Shader\\core.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "core.frag",
+              "DocumentMoniker": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.frag",
+              "RelativeDocumentMoniker": "configinicial\\Shader\\core.frag",
+              "ToolTip": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.frag",
+              "RelativeToolTip": "configinicial\\Shader\\core.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-17T19:03:07.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main_Dibujo2D.cpp",
+              "DocumentMoniker": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Main_Dibujo2D.cpp",
+              "RelativeDocumentMoniker": "configinicial\\Main_Dibujo2D.cpp",
+              "ToolTip": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Main_Dibujo2D.cpp*",
+              "RelativeToolTip": "configinicial\\Main_Dibujo2D.cpp*",
+              "ViewState": "AgIAAGoAAAAAmpmZmVkuwIMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-17T18:57:33.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "core.vs",
+              "DocumentMoniker": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.vs",
+              "RelativeDocumentMoniker": "configinicial\\Shader\\core.vs",
+              "ToolTip": "H:\\kike\\Facultad\\9 Noveno Semestre\\Lab. Compu Gr\u00E1fica\\Pr\u00E1ctica 1\\configinicial\\configinicial\\Shader\\core.vs",
+              "RelativeToolTip": "configinicial\\Shader\\core.vs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-17T19:03:10.005Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
